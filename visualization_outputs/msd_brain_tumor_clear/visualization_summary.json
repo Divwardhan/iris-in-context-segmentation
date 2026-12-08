@@ -1,0 +1,32 @@
+{
+  "dataset": "msd_brain_tumor",
+  "num_cases": 5,
+  "average_dice": 0.8252086400985718,
+  "results": [
+    {
+      "case_id": 1,
+      "dice_score": 0.8625881671905518,
+      "output_file": "case_001_comparison.png"
+    },
+    {
+      "case_id": 2,
+      "dice_score": 0.8016473650932312,
+      "output_file": "case_002_comparison.png"
+    },
+    {
+      "case_id": 3,
+      "dice_score": 0.7853630781173706,
+      "output_file": "case_003_comparison.png"
+    },
+    {
+      "case_id": 4,
+      "dice_score": 0.821133017539978,
+      "output_file": "case_004_comparison.png"
+    },
+    {
+      "case_id": 5,
+      "dice_score": 0.8553115725517273,
+      "output_file": "case_005_comparison.png"
+    }
+  ]
+}

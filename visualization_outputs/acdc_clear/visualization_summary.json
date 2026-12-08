@@ -1,0 +1,32 @@
+{
+  "dataset": "acdc",
+  "num_cases": 5,
+  "average_dice": 0.8624006986618042,
+  "results": [
+    {
+      "case_id": 1,
+      "dice_score": 0.7413454055786133,
+      "output_file": "case_001_comparison.png"
+    },
+    {
+      "case_id": 2,
+      "dice_score": 0.9348434209823608,
+      "output_file": "case_002_comparison.png"
+    },
+    {
+      "case_id": 3,
+      "dice_score": 0.8726586699485779,
+      "output_file": "case_003_comparison.png"
+    },
+    {
+      "case_id": 4,
+      "dice_score": 0.8957419395446777,
+      "output_file": "case_004_comparison.png"
+    },
+    {
+      "case_id": 5,
+      "dice_score": 0.8674140572547913,
+      "output_file": "case_005_comparison.png"
+    }
+  ]
+}

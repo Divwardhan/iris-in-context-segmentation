@@ -1,0 +1,7 @@
+[project]
+name = "iris"
+version = "0.1.0"
+description = "PyTorch reimplementation of IRIS: universal medical image segmentation via in-context learning (Gao et al., CVPR 2025)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []

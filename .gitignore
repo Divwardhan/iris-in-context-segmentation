@@ -1,0 +1,200 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Large model artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Generated datasets / secrets
+kaggle.json
+/datasets/
+
+# Training/demo artefacts to keep local
+demo_outputs/**/checkpoints/
+outputs/checkpoints/
+outputs/**/*.npy
+
+# VSCode / editor cruft
+.vscode/
+.idea/
+
+# Python virtual environments
+.venv/
+env/
+venv/
+
+
+# =====================================================
+# PYTHON
+# =====================================================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# =====================================================
+# VIRTUAL ENVIRONMENTS
+# =====================================================
+
+venv/
+.venv/
+env/
+ENV/
+
+# =====================================================
+# DATASETS
+# =====================================================
+
+/datasets/
+/dataset/
+/data/
+/Data/
+
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+*.dcm
+
+*.npy
+*.npz
+
+# =====================================================
+# CHECKPOINTS / MODELS
+# =====================================================
+
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+checkpoints/
+weights/
+models/
+
+# =====================================================
+# TRAINING OUTPUTS
+# =====================================================
+
+outputs/
+
+cluster_visualizations/
+semantic_analysis/
+pca_clusters/
+
+comparison/
+results/
+runs/
+logs/
+
+# =====================================================
+# TRACKING / LOGGING
+# =====================================================
+
+wandb/
+tensorboard/
+
+server_history*.json
+client_A_metrics*.json
+client_B_metrics*.json
+
+# =====================================================
+# CACHE
+# =====================================================
+
+.cache/
+cache/
+
+.pytest_cache/
+.mypy_cache/
+
+.ipynb_checkpoints/
+
+# =====================================================
+# IDE
+# =====================================================
+
+.vscode/
+.idea/
+
+# =====================================================
+# WINDOWS
+# =====================================================
+
+Thumbs.db
+desktop.ini
+
+# =====================================================
+# MAC
+# =====================================================
+
+.DS_Store
+
+# =====================================================
+# TEMP FILES
+# =====================================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+
+# =====================================================
+# DOCUMENTS
+# =====================================================
+
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+
+# =====================================================
+# ARCHIVES
+# =====================================================
+
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# =====================================================
+# KEEP THESE
+# =====================================================
+
+!requirements_full.txt
+!requirements.txt
+!README.md
+
+# =====================================================
+# EXCLUDED FROM THE PUBLIC REPO (kept locally)
+# =====================================================
+# Auto-generated guide bundle. Contains performance claims that are
+# not reproducible from this repo, plus a private chat export.
+# Pending a cleanup pass before publication.
+docs/
+FINAL_COMPREHENSIVE_REPORT.md
+PROJECT_STRUCTURE.md
+VISUAL_OUTPUTS_GUIDE.md
+README2.md
+
+# Superseded by the README; referenced Windows-only paths and
+# dataset adapters that are no longer registered.
+QUICK_START.md
+RUN_COMMANDS.md
+
+# Windows `tree` dump, UTF-16, not useful in the repo
+structure.txt

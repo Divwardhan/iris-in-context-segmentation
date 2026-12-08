@@ -1,0 +1,32 @@
+{
+  "dataset": "msd_pancreas",
+  "num_cases": 5,
+  "average_dice": 0.0,
+  "results": [
+    {
+      "case_id": 1,
+      "dice_score": 0.0,
+      "output_file": "case_001_comparison.png"
+    },
+    {
+      "case_id": 2,
+      "dice_score": 0.0,
+      "output_file": "case_002_comparison.png"
+    },
+    {
+      "case_id": 3,
+      "dice_score": 0.0,
+      "output_file": "case_003_comparison.png"
+    },
+    {
+      "case_id": 4,
+      "dice_score": 0.0,
+      "output_file": "case_004_comparison.png"
+    },
+    {
+      "case_id": 5,
+      "dice_score": 0.0,
+      "output_file": "case_005_comparison.png"
+    }
+  ]
+}
